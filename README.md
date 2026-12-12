@@ -1,2 +1,21 @@
-# Palmy-Cowboy-Main-Website
-Main website for the Palmy Cowboy app and website.
+# Palmy Cowboy — Main Website
+
+Main public website for Palmy Cowboy — shop front door for boots, hats, bootcut jeans, shirts & belts, with marketplace + app links.
+
+![Palmy Cowboy](docs/palmy-cowboy.gif)
+
+![Screenshot](docs/screenshot.jpg)
+
+## All Palmy Cowboy repos
+- [Palmy-Cowboy-App](https://github.com/iimel3952-sketch/Palmy-Cowboy-App) — Expo marketplace app
+- [Palmy-Cowboy-Website](https://github.com/iimel3952-sketch/Palmy-Cowboy-Website) — marketplace website
+- [Palmy-Cowboy-Main-Website](https://github.com/iimel3952-sketch/Palmy-Cowboy-Main-Website) — main site
+- [Palmy-Cowboy-Explainer-Website](https://github.com/iimel3952-sketch/Palmy-Cowboy-Explainer-Website) — explainer
+
+## Run / test
+```bash
+npx serve .
+npm test
+```
+Honest status: auth/payments not connected yet; seed listings marked DEMO; backend deploy still needed for live shared data. See GITHUB-UPLOAD.md.
+License: Palmy Flask LLC, all rights reserved.
